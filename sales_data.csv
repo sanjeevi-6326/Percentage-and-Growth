@@ -1,0 +1,73 @@
+Order ID,Date,Month,Region,Product,Units
+O001,2026-01-16,01-Jan,North,Notebook,112
+O002,2026-01-08,01-Jan,North,Pen Set,54
+O003,2026-01-14,01-Jan,North,Backpack,14
+O004,2026-01-23,01-Jan,South,Notebook,141
+O005,2026-01-21,01-Jan,South,Pen Set,53
+O006,2026-01-10,01-Jan,South,Backpack,12
+O007,2026-01-11,01-Jan,East,Notebook,108
+O008,2026-01-24,01-Jan,East,Pen Set,65
+O009,2026-01-01,01-Jan,East,Backpack,15
+O010,2026-01-20,01-Jan,West,Notebook,137
+O011,2026-01-05,01-Jan,West,Pen Set,53
+O012,2026-01-22,01-Jan,West,Backpack,16
+O013,2026-02-15,02-Feb,North,Notebook,138
+O014,2026-02-21,02-Feb,North,Pen Set,63
+O015,2026-02-08,02-Feb,North,Backpack,17
+O016,2026-02-12,02-Feb,South,Notebook,148
+O017,2026-02-26,02-Feb,South,Pen Set,57
+O018,2026-02-16,02-Feb,South,Backpack,12
+O019,2026-02-21,02-Feb,East,Notebook,125
+O020,2026-02-19,02-Feb,East,Pen Set,54
+O021,2026-02-02,02-Feb,East,Backpack,14
+O022,2026-02-03,02-Feb,West,Notebook,116
+O023,2026-02-26,02-Feb,West,Pen Set,76
+O024,2026-02-12,02-Feb,West,Backpack,11
+O025,2026-03-05,03-Mar,North,Notebook,121
+O026,2026-03-11,03-Mar,North,Pen Set,63
+O027,2026-03-03,03-Mar,North,Backpack,16
+O028,2026-03-16,03-Mar,South,Notebook,116
+O029,2026-03-01,03-Mar,South,Pen Set,78
+O030,2026-03-28,03-Mar,South,Backpack,16
+O031,2026-03-27,03-Mar,East,Notebook,139
+O032,2026-03-26,03-Mar,East,Pen Set,69
+O033,2026-03-27,03-Mar,East,Backpack,13
+O034,2026-03-16,03-Mar,West,Notebook,147
+O035,2026-03-05,03-Mar,West,Pen Set,75
+O036,2026-03-13,03-Mar,West,Backpack,18
+O037,2026-04-02,04-Apr,North,Notebook,178
+O038,2026-04-22,04-Apr,North,Pen Set,76
+O039,2026-04-20,04-Apr,North,Backpack,19
+O040,2026-04-17,04-Apr,South,Notebook,135
+O041,2026-04-27,04-Apr,South,Pen Set,81
+O042,2026-04-21,04-Apr,South,Backpack,20
+O043,2026-04-03,04-Apr,East,Notebook,173
+O044,2026-04-04,04-Apr,East,Pen Set,64
+O045,2026-04-18,04-Apr,East,Backpack,19
+O046,2026-04-01,04-Apr,West,Notebook,121
+O047,2026-04-02,04-Apr,West,Pen Set,70
+O048,2026-04-04,04-Apr,West,Backpack,21
+O049,2026-05-02,05-May,North,Notebook,177
+O050,2026-05-25,05-May,North,Pen Set,97
+O051,2026-05-21,05-May,North,Backpack,17
+O052,2026-05-08,05-May,South,Notebook,174
+O053,2026-05-01,05-May,South,Pen Set,66
+O054,2026-05-08,05-May,South,Backpack,16
+O055,2026-05-04,05-May,East,Notebook,192
+O056,2026-05-09,05-May,East,Pen Set,85
+O057,2026-05-02,05-May,East,Backpack,17
+O058,2026-05-24,05-May,West,Notebook,151
+O059,2026-05-09,05-May,West,Pen Set,78
+O060,2026-05-01,05-May,West,Backpack,14
+O061,2026-06-14,06-Jun,North,Notebook,185
+O062,2026-06-17,06-Jun,North,Pen Set,91
+O063,2026-06-26,06-Jun,North,Backpack,18
+O064,2026-06-14,06-Jun,South,Notebook,144
+O065,2026-06-10,06-Jun,South,Pen Set,90
+O066,2026-06-14,06-Jun,South,Backpack,16
+O067,2026-06-13,06-Jun,East,Notebook,138
+O068,2026-06-05,06-Jun,East,Pen Set,73
+O069,2026-06-14,06-Jun,East,Backpack,23
+O070,2026-06-13,06-Jun,West,Notebook,168
+O071,2026-06-22,06-Jun,West,Pen Set,71
+O072,2026-06-06,06-Jun,West,Backpack,20

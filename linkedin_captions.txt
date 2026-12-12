@@ -1,0 +1,19 @@
+CAPTION 1 (detailed)
+Lesson 16 of my Data Analytics learning path: Percentages and Growth 📊
+
+I practised on a sample sales dataset and found:
+✅ 35.7% revenue growth from January to June
+✅ 6.3% average compound growth per month
+✅ One dip, in May (-3.6%)
+
+My biggest takeaway: you can't just divide total growth by the number of months, because growth compounds.
+
+Tools: VLOOKUP, SUMIFS, COUNTIFS, IF, pivot tables and conditional formatting.
+GitHub: [paste your folder link]
+
+#DataAnalytics #Excel #LearningInPublic #Internship
+
+CAPTION 2 (short)
+From raw rows to a growth story 📈 Practised percentages, pivot tables and lookups on sample sales data. Jan to Jun: +35.7%.
+Code and workbook: [paste your folder link]
+#Excel #DataAnalytics #Learning
